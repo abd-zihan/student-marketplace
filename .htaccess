@@ -1,0 +1,14 @@
+Options -Indexes
+RewriteEngine On
+
+# Only public URLs should be opened directly.
+RewriteRule ^(Controller|Model|private_documents)(/|$) - [F,NC]
+
+# Keep existing links and form actions, e.g. login.php -> Controller/login.php.
+RewriteRule ^index\.php$ - [END]
+RewriteRule ^functions\.php$ - [F,NC]
+RewriteRule ^([a-z_-]+\.php)$ Controller/$1 [END]
+
+# Support older asset links.
+RewriteRule ^assets/(css|js|images)/([a-zA-Z0-9_.-]+)$ View/$1/$2 [END]
+RewriteRule ^images/([a-zA-Z0-9_.-]+)$ View/images/$1 [END]

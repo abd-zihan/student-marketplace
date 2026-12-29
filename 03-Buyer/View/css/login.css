@@ -1,0 +1,197 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #192a45;
+    background: #eef4fd;
+}
+
+header {
+    background: #192a45;
+    color: white;
+    padding: 20px 5%;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 23px;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 20px;
+}
+
+#illustration {
+    width: 45%;
+    text-align: center;
+    padding: 20px;
+}
+
+#illustration img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+#illustration h2 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+#illustration p {
+    color: #5a6c84;
+    line-height: 1.6;
+}
+
+#loginBox {
+    width: 50%;
+    max-width: 460px;
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(25, 42, 69, 0.12);
+}
+
+#loginBox h2 {
+    font-size: 30px;
+    margin: 0 0 10px;
+}
+
+#loginBox > p {
+    color: #63738c;
+    line-height: 1.5;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 22px 0 8px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #bdcada;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: 2px solid #8a9ce3;
+}
+
+#error {
+    color: #bc2639;
+    font-size: 14px;
+}
+
+button[type="submit"] {
+    width: 100%;
+    margin-top: 12px;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    background: #192a45;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background: #334f80;
+}
+
+#registerText {
+    text-align: center;
+    margin-top: 25px;
+}
+
+#registerText a {
+    color: #3455bf;
+    font-weight: bold;
+}
+
+#demoNote {
+    text-align: center;
+    font-size: 12px;
+}
+
+@media (max-width: 750px) {
+    main {
+        display: block;
+        margin: 20px auto;
+    }
+
+    #illustration,
+    #loginBox {
+        width: 100%;
+        margin: 0 auto 20px;
+    }
+
+    #illustration img {
+        max-width: 230px;
+    }
+
+    #loginBox {
+        padding: 26px;
+    }
+}
+
+#rememberBox {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+    font-weight: normal;
+    font-size: 14px;
+}
+
+#rememberBox input {
+    width: auto;
+    margin: 0;
+}
+
+.notice {
+    color: #2e7d32;
+    font-size: 14px;
+}
+
+.password-field {
+    position: relative;
+}
+.password-field input {
+    padding-right: 48px;
+}
+.password-field input::-ms-reveal {
+    display: none;
+}
+.password-field button {
+    position: absolute;
+    inset: 2px 2px 2px auto;
+    width: 42px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: #526584;
+    cursor: pointer;
+}
+.password-field button:hover {
+    color: #163d73;
+    background: #eef4fd;
+}
+.password-field button:focus-visible {
+    outline: 2px solid #3c63d2;
+}

@@ -1,0 +1,12 @@
+/Model/db.php
+/uploads/*
+!/uploads/.htaccess
+/private_documents/*
+!/private_documents/.htaccess
+.env
+.env.*
+*.log
+*.zip
+*.sql
+!/Model/database/upgrade.sql
+!/Model/database/delivery_location.sql

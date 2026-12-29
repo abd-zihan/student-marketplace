@@ -1,0 +1,138 @@
+body.market {
+    font-family: Arial, sans-serif;
+    background: #f5f6f8;
+    color: #243b63;
+    margin: 0;
+    line-height: 1.5;
+}
+.market main {
+    max-width: 960px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border: 1px solid #dcdfe4;
+    border-radius: 6px;
+}
+.market-menu {
+    padding: 15px;
+    background: #243b63;
+    color: white;
+    line-height: 2;
+    text-align: center;
+}
+.market-menu a {
+    color: white;
+    text-decoration: underline;
+}
+.market label {
+    display: block;
+    margin-top: 12px;
+}
+.market input,
+.market select,
+.market textarea {
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+.market button,
+.market .action {
+    display: inline-block;
+    background: #243b63;
+    color: white;
+    padding: 8px 14px;
+    border: 0;
+    border-radius: 4px;
+    margin: 5px 0;
+    cursor: pointer;
+    text-decoration: none;
+}
+.market table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.market th,
+.market td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+.market .table-scroll {
+    overflow-x: auto;
+}
+.market .error {
+    color: #a32020;
+}
+.market .notice {
+    background: #eef2f8;
+    padding: 10px;
+}
+.market section {
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+@media print {
+    .market-menu,
+    .no-print {
+        display: none !important;
+    }
+    .market main {
+        border: 0;
+    }
+}
+@media (max-width: 650px) {
+    .market main {
+        margin: 8px;
+        padding: 12px;
+    }
+    .layout {
+        display: block;
+    }
+    .sidebar {
+        width: 100%;
+    }
+    .product {
+        width: 100%;
+    }
+}
+
+.market main {
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(25, 42, 69, 0.07);
+}
+.market-menu {
+    background: #192a45;
+}
+.market-menu a {
+    display: inline-block;
+    padding: 3px 5px;
+    text-decoration: none;
+}
+.market-menu a:hover {
+    text-decoration: underline;
+}
+.market th {
+    background: #eef3fa;
+}
+.market table input[type="number"] {
+    width: 76px;
+}
+.cart-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+    padding: 14px;
+    background: #eef3fa;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+.cart-summary a {
+    margin-left: auto;
+}
+.market button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
